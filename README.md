@@ -185,6 +185,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 ### Sales & Outreach
 - [ZeroGTM](https://www.gtm-zero.com/) – Open-source AI SDR agent for automated outbound sales prospecting and outreach
 - [Pulse](https://pulsecorp.co) – AI-moderated customer interviews for market research.
+- [Genaya](https://www.genaya.com) – AI receptionist for calls, texts and chats, with a CRM and email and SMS campaigns, for service businesses.
 
 ### Design & Content
 - [Midjourney](https://www.midjourney.com/)
