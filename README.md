@@ -186,6 +186,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 ### Sales & Outreach
 - [ZeroGTM](https://www.gtm-zero.com/) – Open-source AI SDR agent for automated outbound sales prospecting and outreach
 - [Pulse](https://pulsecorp.co) – AI-moderated customer interviews for market research.
+- [MimikFlow](https://mimikflow.com/) – AI SDR that finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and books meetings.
 
 ### Design & Content
 - [Midjourney](https://www.midjourney.com/)

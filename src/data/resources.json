@@ -509,6 +509,12 @@
               "link": "https://pulsecorp.co",
               "description": "AI-moderated customer interviews for market research",
               "difficulty": "Beginner"
+            },
+            {
+              "name": "MimikFlow",
+              "link": "https://mimikflow.com/",
+              "description": "AI SDR that finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and books meetings",
+              "difficulty": "Beginner"
             }
           ]
         },
