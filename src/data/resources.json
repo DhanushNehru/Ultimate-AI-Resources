@@ -492,6 +492,12 @@
               "link": "https://getyoutubetranscript.com/docs",
               "description": "REST API that returns YouTube video transcripts as text or timestamped JSON for LLM, RAG and summarization pipelines",
               "difficulty": "Beginner"
+            },
+            {
+              "name": "Free LLM API Hub",
+              "link": "https://freellmapihub.com/",
+              "description": "Dated, sourced directory of free-tier and trial-credit LLM API providers, also as a no-auth JSON API and CSV",
+              "difficulty": "Beginner"
             }
           ]
         },

@@ -182,6 +182,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [Anthropic Claude](https://www.anthropic.com/api)
 - [Cohere](https://cohere.com/)
 - [GetYouTubeTranscript API](https://getyoutubetranscript.com/docs) – REST API that returns YouTube video transcripts as text or timestamped JSON for LLM, RAG and summarization pipelines.
+- [Free LLM API Hub](https://freellmapihub.com/) – Dated, sourced directory of free-tier and trial-credit LLM API providers, also as a no-auth JSON API and CSV.
 
 ### Sales & Outreach
 - [ZeroGTM](https://www.gtm-zero.com/) – Open-source AI SDR agent for automated outbound sales prospecting and outreach
