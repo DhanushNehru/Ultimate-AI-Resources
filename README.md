@@ -195,6 +195,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) – Free native design app built in Rust that opens and saves .fig files and ships a local MCP server, so a coding agent can inspect and edit the open file; source-available (PolyForm Shield).
 
 ---
+- [Vidmoat](https://www.vidmoat.com/) – Hosted AI video editor: describe the edit in chat, review it on a real multi-track timeline, and render MP4.
 
 ## Ethics, Safety & Governance
 - [AI Alliance](https://theaialliance.org/)
