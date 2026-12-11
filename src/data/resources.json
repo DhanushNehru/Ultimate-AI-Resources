@@ -429,6 +429,12 @@
               "link": "https://docs.claude.com/en/docs/claude-code",
               "description": "Command-line AI coding agent",
               "difficulty": "Beginner"
+            },
+            {
+              "name": "Super Agent",
+              "link": "https://super-agent.team/",
+              "description": "Always-on agent that runs Claude Code or Codex across your computers, controlled from web, phone, WeChat or Telegram",
+              "difficulty": "Beginner"
             }
           ]
         },
