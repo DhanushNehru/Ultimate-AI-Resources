@@ -168,6 +168,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [Tabnine](https://www.tabnine.com/) – AI assistant for code completion
 - [Windsurf](https://codeium.com/windsurf) – Agentic IDE by Codeium
 - [Claude Code](https://docs.claude.com/en/docs/claude-code) – Command-line AI coding agent
+- [Super Agent](https://super-agent.team/) – Always-on agent that runs Claude Code or Codex across your computers, controlled from web, phone, WeChat or Telegram
 
 ### AI Testing & QA
 - [agent-qa](https://github.com/vostride/agent-qa) – Self-improving QA agent for natural-language web and mobile tests, with CLI and MCP integration
