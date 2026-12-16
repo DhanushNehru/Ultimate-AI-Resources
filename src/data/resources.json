@@ -562,16 +562,22 @@
               "link": "https://jangtrinh.github.io/design-os-studio/",
               "description": "Free native design app built in Rust that opens and saves .fig files and ships a local MCP server, so a coding agent can inspect and edit the open file; source-available (PolyForm Shield)",
               "difficulty": "Intermediate"
+            },
+            {
+              "name": "Magic Hour",
+              "link": "https://magichour.ai/",
+              "description": "Browser-based AI video, image, and audio creation and editing platform (image-to-video, text-to-video, lip sync, face swap) for creators and teams, with a developer API and SDKs.",
+              "difficulty": "Beginner"
             }
           ]
         }
       ]
     },
     {
-      "name": "\ud83d\udca1 Real-World Use Cases & Examples",
+      "name": "💡 Real-World Use Cases & Examples",
       "subcategories": [
         {
-          "name": "\ud83c\udfe2 Enterprise Applications",
+          "name": "🏢 Enterprise Applications",
           "items": [
             {
               "name": "Example Repo",
@@ -596,7 +602,7 @@
       ]
     },
     {
-      "name": "\ud83c\udfa4 AI Interview Preparation",
+      "name": "🎤 AI Interview Preparation",
       "subcategories": [
         {
           "name": "Resources",
@@ -629,112 +635,112 @@
       "name": "OpenAI o1",
       "link": "https://openai.com/o1/",
       "description": "Next-gen reasoning model (Dec 2024)",
-      "tag": "\ud83d\ude80 Breakthrough Tools"
+      "tag": "🚀 Breakthrough Tools"
     },
     {
       "name": "Google Gemini 2.0",
       "link": "https://deepmind.google/technologies/gemini/",
       "description": "Multimodal powerhouse",
-      "tag": "\ud83d\ude80 Breakthrough Tools"
+      "tag": "🚀 Breakthrough Tools"
     },
     {
       "name": "Anthropic Claude 3.5 Sonnet",
       "link": "https://www.anthropic.com/claude",
       "description": "Best coding assistant (200K context)",
-      "tag": "\ud83d\ude80 Breakthrough Tools"
+      "tag": "🚀 Breakthrough Tools"
     },
     {
       "name": "Perplexity Pro",
       "link": "https://www.perplexity.ai/",
       "description": "AI-powered search engine",
-      "tag": "\ud83d\ude80 Breakthrough Tools"
+      "tag": "🚀 Breakthrough Tools"
     },
     {
       "name": "NotebookLM",
       "link": "https://notebooklm.google/",
       "description": "Google's AI note-taking with audio insights",
-      "tag": "\ud83d\ude80 Breakthrough Tools"
+      "tag": "🚀 Breakthrough Tools"
     },
     {
       "name": "Sora by OpenAI",
       "link": "https://openai.com/sora",
       "description": "Text-to-video generation (limited access)",
-      "tag": "\ud83d\ude80 Breakthrough Tools"
+      "tag": "🚀 Breakthrough Tools"
     },
     {
       "name": "Pika Labs",
       "link": "https://pika.art/",
       "description": "Video generation from text/images",
-      "tag": "\ud83d\ude80 Breakthrough Tools"
+      "tag": "🚀 Breakthrough Tools"
     },
     {
       "name": "HeyGen",
       "link": "https://www.heygen.com/",
       "description": "AI avatar & video translation",
-      "tag": "\ud83d\ude80 Breakthrough Tools"
+      "tag": "🚀 Breakthrough Tools"
     },
     {
       "name": "Zed AI",
       "link": "https://zed.dev/",
       "description": "Lightning-fast multiplayer code editor with AI",
-      "tag": "\ud83d\udcbb Developer Tools (2025)"
+      "tag": "💻 Developer Tools (2025)"
     },
     {
       "name": "Pieces for Developers",
       "link": "https://pieces.app/",
       "description": "AI-powered code snippets manager",
-      "tag": "\ud83d\udcbb Developer Tools (2025)"
+      "tag": "💻 Developer Tools (2025)"
     },
     {
       "name": "Phind",
       "link": "https://www.phind.com/",
       "description": "AI search engine for developers",
-      "tag": "\ud83d\udcbb Developer Tools (2025)"
+      "tag": "💻 Developer Tools (2025)"
     },
     {
       "name": "Continue.dev",
       "link": "https://continue.dev/",
       "description": "Open-source Copilot alternative",
-      "tag": "\ud83d\udcbb Developer Tools (2025)"
+      "tag": "💻 Developer Tools (2025)"
     },
     {
       "name": "Cody by Sourcegraph",
       "link": "https://sourcegraph.com/cody",
       "description": "AI coding assistant with codebase context",
-      "tag": "\ud83d\udcbb Developer Tools (2025)"
+      "tag": "💻 Developer Tools (2025)"
     },
     {
       "name": "Magnific AI",
       "link": "https://magnific.ai/",
       "description": "AI image upscaler (insane quality)",
-      "tag": "\ud83c\udfa8 Creative & Design"
+      "tag": "🎨 Creative & Design"
     },
     {
       "name": "Leonardo.AI",
       "link": "https://leonardo.ai/",
       "description": "Game asset generation",
-      "tag": "\ud83c\udfa8 Creative & Design"
+      "tag": "🎨 Creative & Design"
     },
     {
       "name": "Ideogram",
       "link": "https://ideogram.ai/",
       "description": "Text rendering in images (finally!)",
-      "tag": "\ud83c\udfa8 Creative & Design"
+      "tag": "🎨 Creative & Design"
     },
     {
       "name": "CapCut AI",
       "link": "https://www.capcut.com/",
       "description": "AI video editing for creators",
-      "tag": "\ud83c\udfa8 Creative & Design"
+      "tag": "🎨 Creative & Design"
     },
     {
       "name": "APPLORE",
       "link": "https://applore.app/ai-app-icon-generator",
       "description": "AI app icon generator backed by a library of 18,000+ real app icons",
-      "tag": "\ud83c\udfa8 Creative & Design"
+      "tag": "🎨 Creative & Design"
     }
   ],
-  "roadmap": "graph LR\n    A[\ud83c\udf31 Beginner] --> B[\ud83d\udcca Python + Math]\n    B --> C[\ud83e\udd16 ML Basics]\n    C --> D[\ud83e\udde0 Deep Learning]\n    D --> E[\ud83d\udd2e LLMs & Transformers]\n    E --> F[\ud83d\ude80 Production & MLOps]\n    F --> G[\u2b50 AI Expert]",
+  "roadmap": "graph LR\n    A[🌱 Beginner] --> B[📊 Python + Math]\n    B --> C[🤖 ML Basics]\n    C --> D[🧠 Deep Learning]\n    D --> E[🔮 LLMs & Transformers]\n    E --> F[🚀 Production & MLOps]\n    F --> G[⭐ AI Expert]",
   "quick_start": [
     {
       "title": "Option 1: ChatBot with LangChain + OpenAI",
