@@ -510,6 +510,12 @@
               "link": "https://healthvietnam.com/en/ai-agent",
               "description": "Zero-auth OpenAPI 3.1 REST API and Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp) exposing 5 read-only clinical tools, 37 stateless medical calculators, 5 SKILL.md agent skills, and a 15-language CC BY 4.0 health directory",
               "difficulty": "Beginner"
+            },
+            {
+              "name": "Outrun AI",
+              "link": "https://outrun.to",
+              "description": "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription",
+              "difficulty": "Beginner"
             }
           ]
         },
