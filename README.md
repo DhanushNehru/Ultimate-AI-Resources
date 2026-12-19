@@ -199,6 +199,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) – Free native design app built in Rust that opens and saves .fig files and ships a local MCP server, so a coding agent can inspect and edit the open file; source-available (PolyForm Shield).
 - [Starpop](https://starpop.ai) – AI ad agent that researches customer language and winning ads, then generates UGC, static and video ads for e-commerce, apps and SaaS.
 - [SpokesX](https://www.spokesx.com/) – AI video creation and marketing workspace with brand workspaces, reusable AIGC spokesperson actors, upfront credit quotes, and pre-publish human review.
+- [ClipReap](https://freeaiclipper.com/) – Browser-based AI video clipper that turns long YouTube, Twitch, Kick, and podcast videos into captioned 9:16 vertical clips with full-frame layouts (Title bar, Blur fill, Facecam split); 1 free video/day up to 15 min without sign-up.
 
 ---
 
