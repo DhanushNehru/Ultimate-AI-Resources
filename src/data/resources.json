@@ -516,6 +516,12 @@
               "link": "https://outrun.to",
               "description": "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription",
               "difficulty": "Beginner"
+            },
+            {
+              "name": "Kunavo",
+              "link": "https://kunavo.com/docs/quickstart",
+              "description": "Pay-as-you-go API gateway for GPT and Claude with curl, Python and Node.js examples for Chat Completions.",
+              "difficulty": "Beginner"
             }
           ]
         },
