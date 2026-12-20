@@ -185,6 +185,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [GetYouTubeTranscript API](https://getyoutubetranscript.com/docs) – REST API that returns YouTube video transcripts as text or timestamped JSON for LLM, RAG and summarization pipelines.
 - [Free LLM API Hub](https://freellmapihub.com/) – Dated, sourced directory of free-tier and trial-credit LLM API providers, also as a no-auth JSON API and CSV.
 - [Health Vietnam](https://healthvietnam.com/en/ai-agent) – Zero-auth OpenAPI 3.1 REST API and Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`) exposing 5 read-only clinical tools, 37 stateless medical calculators, 5 SKILL.md agent skills, and a 15-language CC BY 4.0 health directory.
+- [TranscriptFetch](https://transcriptfetch.com/docs): One transcript API for YouTube, TikTok and Instagram, from one video to whole channels, with search and monitors.
 - [Outrun AI](https://outrun.to) – Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription.
 
 ### Sales & Outreach
