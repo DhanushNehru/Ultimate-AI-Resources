@@ -186,6 +186,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [Free LLM API Hub](https://freellmapihub.com/) – Dated, sourced directory of free-tier and trial-credit LLM API providers, also as a no-auth JSON API and CSV.
 - [Health Vietnam](https://healthvietnam.com/en/ai-agent) – Zero-auth OpenAPI 3.1 REST API and Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`) exposing 5 read-only clinical tools, 37 stateless medical calculators, 5 SKILL.md agent skills, and a 15-language CC BY 4.0 health directory.
 - [Outrun AI](https://outrun.to) – Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription.
+- [A7s Analytics (A7s.ai)](https://a7s.ai/docs/mcp) – Privacy-first web and AI traffic analytics with a hosted Streamable HTTP Remote MCP server (https://a7s.ai/mcp, OAuth 2.1 PKCE / API key), a read-only HTTP Stats API, AI crawler and GEO tracking, a no-card free tier (5 sites, 100K human PV/month, 100 MCP/API queries/month), and MIT-licensed agent skills.
 
 ### Sales & Outreach
 - [ZeroGTM](https://www.gtm-zero.com/) – Open-source AI SDR agent for automated outbound sales prospecting and outreach

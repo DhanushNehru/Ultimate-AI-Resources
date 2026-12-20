@@ -516,6 +516,12 @@
               "link": "https://outrun.to",
               "description": "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription",
               "difficulty": "Beginner"
+            },
+            {
+              "name": "A7s Analytics (A7s.ai)",
+              "link": "https://a7s.ai/docs/mcp",
+              "description": "Privacy-first web and AI traffic analytics with a hosted Streamable HTTP Remote MCP server (https://a7s.ai/mcp, OAuth 2.1 PKCE / API key), a read-only HTTP Stats API, AI crawler and GEO tracking, a no-card free tier (5 sites, 100K human PV/month, 100 MCP/API queries/month), and MIT-licensed agent skills",
+              "difficulty": "Beginner"
             }
           ]
         },
