@@ -512,6 +512,12 @@
               "difficulty": "Beginner"
             },
             {
+              "name": "TranscriptFetch",
+              "link": "https://transcriptfetch.com/docs",
+              "description": "One transcript API for YouTube, TikTok and Instagram, from one video to whole channels, with search and monitors",
+              "difficulty": "Beginner"
+            },
+            {
               "name": "Outrun AI",
               "link": "https://outrun.to",
               "description": "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription",
