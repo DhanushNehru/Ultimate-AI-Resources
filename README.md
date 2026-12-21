@@ -177,6 +177,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [Bubble + AI](https://bubble.io/ai)
 - [Make.com AI Agents](https://www.make.com/en/ai)
 - [Dify.ai](https://dify.ai/)
+- [Seele AI](https://www.seeles.ai/) – Create a playable game from a prompt and test it in the browser.
 
 ### AI APIs
 - [OpenAI API](https://platform.openai.com/)
