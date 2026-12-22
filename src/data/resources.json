@@ -504,6 +504,24 @@
               "link": "https://freellmapihub.com/",
               "description": "Dated, sourced directory of free-tier and trial-credit LLM API providers, also as a no-auth JSON API and CSV",
               "difficulty": "Beginner"
+            },
+            {
+              "name": "Health Vietnam",
+              "link": "https://healthvietnam.com/en/ai-agent",
+              "description": "Zero-auth OpenAPI 3.1 REST API and Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp) exposing 5 read-only clinical tools, 37 stateless medical calculators, 5 SKILL.md agent skills, and a 15-language CC BY 4.0 health directory",
+              "difficulty": "Beginner"
+            },
+            {
+              "name": "TranscriptFetch",
+              "link": "https://transcriptfetch.com/docs",
+              "description": "One transcript API for YouTube, TikTok and Instagram, from one video to whole channels, with search and monitors",
+              "difficulty": "Beginner"
+            },
+            {
+              "name": "Outrun AI",
+              "link": "https://outrun.to",
+              "description": "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription",
+              "difficulty": "Beginner"
             }
           ]
         },
