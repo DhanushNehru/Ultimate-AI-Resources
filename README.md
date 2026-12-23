@@ -205,6 +205,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [Beautyface](https://beautyface.app/) – AI photo editor and retouch studio: describe the change in words to retouch skin, swap outfits, relight the shot or replace the background, or start from an AI photoshoot template for headshots, portraits and dating-profile photos; free online editing.
 
 ---
+- [Vidmoat](https://www.vidmoat.com/) – Hosted AI video editor: describe the edit in chat, review it on a real multi-track timeline, and render MP4.
 
 ## Ethics, Safety & Governance
 - [AI Alliance](https://theaialliance.org/)
