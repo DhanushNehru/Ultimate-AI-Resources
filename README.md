@@ -189,6 +189,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [Health Vietnam](https://healthvietnam.com/en/ai-agent) – Zero-auth OpenAPI 3.1 REST API and Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`) exposing 5 read-only clinical tools, 37 stateless medical calculators, 5 SKILL.md agent skills, and a 15-language CC BY 4.0 health directory.
 - [TranscriptFetch](https://transcriptfetch.com/docs): One transcript API for YouTube, TikTok and Instagram, from one video to whole channels, with search and monitors.
 - [Outrun AI](https://outrun.to) – Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription.
+- [MartLLM](https://martllm.com/models) – Prepaid OpenAI-compatible API and hosted MCP server for 287 image, 572 video, 44 speech and 74 music models, each call quotable ahead of time and capped at a maximum cost.
 
 ### Sales & Outreach
 - [ZeroGTM](https://www.gtm-zero.com/) – Open-source AI SDR agent for automated outbound sales prospecting and outreach
