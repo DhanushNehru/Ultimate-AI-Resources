@@ -430,6 +430,8 @@ graph LR
 
 ## 🎯 Expert Tips & Best Practices
 
+> 📘 **Full guide:** [AI Best Practices & Guidelines](BEST_PRACTICES.md) — prompt engineering patterns, RAG implementation tips and a production deployment checklist.
+
 ### 🔥 Prompt Engineering Secrets
 
 1. **Be Specific**: ❌ "Write code" → ✅ "Write a Python function that validates email addresses using regex"
