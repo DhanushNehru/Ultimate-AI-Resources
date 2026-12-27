@@ -206,6 +206,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [SpokesX](https://www.spokesx.com/) – AI video creation and marketing workspace with brand workspaces, reusable AIGC spokesperson actors, upfront credit quotes, and pre-publish human review.
 - [Beautyface](https://beautyface.app/) – AI photo editor and retouch studio: describe the change in words to retouch skin, swap outfits, relight the shot or replace the background, or start from an AI photoshoot template for headshots, portraits and dating-profile photos; free online editing.
 - [Seonix](https://seonix.ai/) – Website audit, keyword research and AI-written SEO articles published on a schedule to WordPress, Shopify, Webflow, Ghost or Wix; free plan available.
+- [LobbyClip](https://www.lobbyclip.com/) – Creates Hotel Lobby-style duo clips from two photos of friends, couples or pets; paid 1–15-second 480p/720p MP4 videos.
 
 ---
 
