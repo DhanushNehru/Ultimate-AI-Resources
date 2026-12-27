@@ -12,7 +12,8 @@ import {
   MessageSquare,
   TrendingUp,
   Map,
-  Code
+  Code,
+  CheckCircle2
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import resourcesData from './data/resources.json';
@@ -175,12 +176,10 @@ export default function App() {
               <div className="space-y-12">
                 {category.subcategories.map((sub) => (
                   <div key={sub.name}>
-                    {sub.name !== category.name && (
-                      <h3 className="text-xl font-bold mb-6 text-muted flex items-center gap-2">
-                        <span className="w-1 h-1 rounded-full bg-primary" />
-                        {sub.name}
-                      </h3>
-                    )}
+                    <h3 className="text-xl font-bold mb-6 text-muted flex items-center gap-2">
+                      <span className="w-1 h-1 rounded-full bg-primary" />
+                      {sub.name}
+                    </h3>
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                       {sub.items.map((item, idx) => (
                         <ResourceCard key={`${item.name}-${idx}`} item={item} />
@@ -304,8 +303,8 @@ export default function App() {
           © 2026 Developed by Dhanush Nehru.
         </p>
         <div className="flex items-center gap-6">
-          <a href="https://github.com/DhanushNehru/Ultimate-AI-Resources#contribute" target="_blank" rel="noopener noreferrer" className="text-muted hover:text-white transition-colors text-sm">Contribute</a>
-          <a href="https://github.com/DhanushNehru/Ultimate-AI-Resources#readme" target="_blank" rel="noopener noreferrer" className="text-muted hover:text-white transition-colors text-sm">About</a>
+          <a href="#" className="text-muted hover:text-white transition-colors text-sm">Contribute</a>
+          <a href="#" className="text-muted hover:text-white transition-colors text-sm">About</a>
           <a href="https://github.com/DhanushNehru/Ultimate-AI-Resources" className="text-muted hover:text-white transition-colors">
             <Github className="w-5 h-5" />
           </a>

@@ -12,7 +12,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 
 | You Want | We Deliver |
 |--------|-----------|
-| **One source of truth** for AI tools | 100+ vetted links |
+| **One source of truth** for AI tools | 500+ vetted links |
 | **Beginner-friendly learning paths** | Curated courses & tutorials |
 | **Production-ready MLOps** | Tools, pipelines, monitoring |
 | **Cutting-edge research** | Papers, models, benchmarks |
@@ -453,7 +453,7 @@ graph LR
 - Never put API keys in code (use env variables)
 - Implement rate limiting
 - Sanitize user inputs
-- Guard against prompt injection
+- Use prompt injection防护
 - Audit AI outputs before production use
 
 ### ⚡ Performance Tips
