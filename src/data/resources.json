@@ -512,15 +512,15 @@
               "difficulty": "Beginner"
             },
             {
-              "name": "Outrun AI",
-              "link": "https://outrun.to",
-              "description": "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription",
+              "name": "TranscriptFetch",
+              "link": "https://transcriptfetch.com/docs",
+              "description": "One transcript API for YouTube, TikTok and Instagram, from one video to whole channels, with search and monitors",
               "difficulty": "Beginner"
             },
             {
-              "name": "Kunavo",
-              "link": "https://kunavo.com/docs/quickstart",
-              "description": "Pay-as-you-go API gateway for GPT and Claude with curl, Python and Node.js examples for Chat Completions.",
+              "name": "Outrun AI",
+              "link": "https://outrun.to",
+              "description": "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription",
               "difficulty": "Beginner"
             }
           ]
@@ -544,6 +544,12 @@
               "name": "MimikFlow",
               "link": "https://mimikflow.com/",
               "description": "AI SDR that finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and books meetings",
+              "difficulty": "Beginner"
+            },
+            {
+              "name": "LinkedIn People Search Scraper (Apify)",
+              "link": "https://apify.com/johnvc/linkedin-people-search-api",
+              "description": "Finds LinkedIn profiles by keywords, title, company or location and returns structured profile data for sales prospecting",
               "difficulty": "Beginner"
             }
           ]
