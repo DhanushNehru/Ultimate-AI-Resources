@@ -12,7 +12,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 
 | You Want | We Deliver |
 |--------|-----------|
-| **One source of truth** for AI tools | 500+ vetted links |
+| **One source of truth** for AI tools | 100+ vetted links |
 | **Beginner-friendly learning paths** | Curated courses & tutorials |
 | **Production-ready MLOps** | Tools, pipelines, monitoring |
 | **Cutting-edge research** | Papers, models, benchmarks |
@@ -49,6 +49,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
   - [AI APIs](#ai-apis)
   - [Sales & Outreach](#sales--outreach)
   - [Design & Content](#design--content)
+  - [AI Chat & Assistants](#ai-chat--assistants)
 - [Ethics, Safety & Governance](#ethics-safety--governance)
 - [Communities & Events](#communities--events)
 - [Trending AI Tools (2025-2026)](#trending-ai-tools-2025-2026)
@@ -206,6 +207,9 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [SpokesX](https://www.spokesx.com/) – AI video creation and marketing workspace with brand workspaces, reusable AIGC spokesperson actors, upfront credit quotes, and pre-publish human review.
 - [Beautyface](https://beautyface.app/) – AI photo editor and retouch studio: describe the change in words to retouch skin, swap outfits, relight the shot or replace the background, or start from an AI photoshoot template for headshots, portraits and dating-profile photos; free online editing.
 - [Seonix](https://seonix.ai/) – Website audit, keyword research and AI-written SEO articles published on a schedule to WordPress, Shopify, Webflow, Ghost or Wix; free plan available.
+
+### AI Chat & Assistants
+- [Whizi](https://whizi.io/) – GPT, Claude, Gemini, Grok and 280+ AI models in one app, with model switching mid-chat, image and video generation and chat with PDFs.
 
 ---
 
@@ -447,7 +451,7 @@ graph LR
 - Never put API keys in code (use env variables)
 - Implement rate limiting
 - Sanitize user inputs
-- Use prompt injection防护
+- Guard against prompt injection
 - Audit AI outputs before production use
 
 ### ⚡ Performance Tips

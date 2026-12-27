@@ -435,6 +435,12 @@
               "link": "https://super-agent.team/",
               "description": "Always-on agent that runs Claude Code or Codex across your computers, controlled from web, phone, WeChat or Telegram",
               "difficulty": "Beginner"
+            },
+            {
+              "name": "Superagent",
+              "link": "https://github.com/pungme/superagent-desktop",
+              "description": "Open-source desktop app that runs Claude Code, Codex and Antigravity agents in parallel git worktrees (macOS, Windows beta)",
+              "difficulty": "Beginner"
             }
           ]
         },
@@ -469,6 +475,12 @@
               "link": "https://dify.ai/",
               "description": "",
               "difficulty": "Beginner"
+            },
+            {
+              "name": "Seele AI",
+              "link": "https://www.seeles.ai/",
+              "description": "Create a playable game from a prompt and test it in the browser.",
+              "difficulty": "Beginner"
             }
           ]
         },
@@ -496,31 +508,31 @@
             {
               "name": "GetYouTubeTranscript API",
               "link": "https://getyoutubetranscript.com/docs",
-              "description": "REST API that returns YouTube video transcripts as text or timestamped JSON for LLM, RAG and summarization pipelines",
+              "description": "REST API that returns YouTube video transcripts as text or timestamped JSON for LLM, RAG and summarization pipelines.",
               "difficulty": "Beginner"
             },
             {
               "name": "Free LLM API Hub",
               "link": "https://freellmapihub.com/",
-              "description": "Dated, sourced directory of free-tier and trial-credit LLM API providers, also as a no-auth JSON API and CSV",
+              "description": "Dated, sourced directory of free-tier and trial-credit LLM API providers, also as a no-auth JSON API and CSV.",
               "difficulty": "Beginner"
             },
             {
               "name": "Health Vietnam",
               "link": "https://healthvietnam.com/en/ai-agent",
-              "description": "Zero-auth OpenAPI 3.1 REST API and Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp) exposing 5 read-only clinical tools, 37 stateless medical calculators, 5 SKILL.md agent skills, and a 15-language CC BY 4.0 health directory",
+              "description": "Zero-auth OpenAPI 3.1 REST API and Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`) exposing 5 read-only clinical tools, 37 stateless medical calculators, 5 SKILL.md agent skills, and a 15-language CC BY 4.0 health directory.",
               "difficulty": "Beginner"
             },
             {
               "name": "TranscriptFetch",
               "link": "https://transcriptfetch.com/docs",
-              "description": "One transcript API for YouTube, TikTok and Instagram, from one video to whole channels, with search and monitors",
+              "description": "One transcript API for YouTube, TikTok and Instagram, from one video to whole channels, with search and monitors.",
               "difficulty": "Beginner"
             },
             {
               "name": "Outrun AI",
               "link": "https://outrun.to",
-              "description": "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription",
+              "description": "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription.",
               "difficulty": "Beginner"
             }
           ]
@@ -537,19 +549,19 @@
             {
               "name": "Pulse",
               "link": "https://pulsecorp.co",
-              "description": "AI-moderated customer interviews for market research",
+              "description": "AI-moderated customer interviews for market research.",
               "difficulty": "Beginner"
             },
             {
               "name": "MimikFlow",
               "link": "https://mimikflow.com/",
-              "description": "AI SDR that finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and books meetings",
+              "description": "AI SDR that finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and books meetings.",
               "difficulty": "Beginner"
             },
             {
               "name": "LinkedIn People Search Scraper (Apify)",
               "link": "https://apify.com/johnvc/linkedin-people-search-api",
-              "description": "Finds LinkedIn profiles by keywords, title, company or location and returns structured profile data for sales prospecting",
+              "description": "Finds LinkedIn profiles by keywords, title, company or location and returns structured profile data for sales prospecting.",
               "difficulty": "Beginner"
             }
           ]
@@ -578,40 +590,75 @@
             {
               "name": "Wavegrain",
               "link": "https://wavegrain.com/",
-              "description": "Makes TikTok slideshows and Instagram carousels from your brand and photos, then schedules and posts them",
+              "description": "Makes TikTok slideshows and Instagram carousels from your brand and photos, then schedules and posts them.",
               "difficulty": "Beginner"
             },
             {
               "name": "DESIGN:OS Studio",
               "link": "https://jangtrinh.github.io/design-os-studio/",
-              "description": "Free native design app built in Rust that opens and saves .fig files and ships a local MCP server, so a coding agent can inspect and edit the open file; source-available (PolyForm Shield)",
-              "difficulty": "Intermediate"
+              "description": "Free native design app built in Rust that opens and saves .fig files and ships a local MCP server, so a coding agent can inspect and edit the open file; source-available (PolyForm Shield).",
+              "difficulty": "Beginner"
+            },
+            {
+              "name": "Starpop",
+              "link": "https://starpop.ai",
+              "description": "AI ad agent that researches customer language and winning ads, then generates UGC, static and video ads for e-commerce, apps and SaaS.",
+              "difficulty": "Beginner"
+            },
+            {
+              "name": "SpokesX",
+              "link": "https://www.spokesx.com/",
+              "description": "AI video creation and marketing workspace with brand workspaces, reusable AIGC spokesperson actors, upfront credit quotes, and pre-publish human review.",
+              "difficulty": "Beginner"
+            },
+            {
+              "name": "Beautyface",
+              "link": "https://beautyface.app/",
+              "description": "AI photo editor and retouch studio: describe the change in words to retouch skin, swap outfits, relight the shot or replace the background, or start from an AI photoshoot template for headshots, portraits and dating-profile photos; free online editing.",
+              "difficulty": "Beginner"
+            },
+            {
+              "name": "Seonix",
+              "link": "https://seonix.ai/",
+              "description": "Website audit, keyword research and AI-written SEO articles published on a schedule to WordPress, Shopify, Webflow, Ghost or Wix; free plan available.",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "name": "AI Chat & Assistants",
+          "items": [
+            {
+              "name": "Whizi",
+              "link": "https://whizi.io/",
+              "description": "GPT, Claude, Gemini, Grok and 280+ AI models in one app, with model switching mid-chat, image and video generation and chat with PDFs.",
+              "difficulty": "Beginner"
             }
           ]
         }
       ]
     },
     {
-      "name": "\ud83d\udca1 Real-World Use Cases & Examples",
+      "name": "Ethics, Safety & Governance",
       "subcategories": [
         {
-          "name": "\ud83c\udfe2 Enterprise Applications",
+          "name": "Ethics, Safety & Governance",
           "items": [
             {
-              "name": "Example Repo",
-              "link": "https://github.com/langchain-ai/langchain/tree/master/templates/rag-conversation",
+              "name": "AI Alliance",
+              "link": "https://theaialliance.org/",
               "description": "",
               "difficulty": "Beginner"
             },
             {
-              "name": "Tutorial",
-              "link": "https://www.anthropic.com/news/claude-code-review",
+              "name": "Partnership on AI",
+              "link": "https://partnershiponai.org/",
               "description": "",
               "difficulty": "Beginner"
             },
             {
-              "name": "Demo",
-              "link": "https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence",
+              "name": "AI Safety Benchmarks",
+              "link": "https://www.anthropic.com/news/introducing-claude-3",
               "description": "",
               "difficulty": "Beginner"
             }
@@ -620,27 +667,79 @@
       ]
     },
     {
-      "name": "\ud83c\udfa4 AI Interview Preparation",
+      "name": "Communities & Events",
       "subcategories": [
         {
-          "name": "Resources",
+          "name": "Communities & Events",
           "items": [
             {
-              "name": "ML Interview Guide",
-              "link": "https://github.com/khangich/machine-learning-interview",
+              "name": "r/MachineLearning",
+              "link": "https://www.reddit.com/r/MachineLearning/",
               "description": "",
               "difficulty": "Beginner"
             },
             {
-              "name": "LeetCode ML Problems",
-              "link": "https://leetcode.com/problemset/machine-learning/",
+              "name": "Hugging Face Discord",
+              "link": "https://huggingface.co/join/discord",
               "description": "",
               "difficulty": "Beginner"
             },
             {
-              "name": "System Design for ML",
-              "link": "https://github.com/chiphuyen/machine-learning-systems-design",
+              "name": "NeurIPS, ICML, ICLR",
+              "link": "https://neurips.cc/",
               "description": "",
+              "difficulty": "Beginner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hidden Gems: Underrated Tools",
+      "subcategories": [
+        {
+          "name": "Hidden Gems: Underrated Tools",
+          "items": [
+            {
+              "name": "Marvin",
+              "link": "https://github.com/PrefectHQ/marvin",
+              "description": "Build AI-powered software",
+              "difficulty": "Beginner"
+            },
+            {
+              "name": "Instructor",
+              "link": "https://github.com/jxnl/instructor",
+              "description": "Structured outputs from LLMs",
+              "difficulty": "Beginner"
+            },
+            {
+              "name": "DSPy",
+              "link": "https://github.com/stanfordnlp/dspy",
+              "description": "Programming foundation models",
+              "difficulty": "Beginner"
+            },
+            {
+              "name": "Autogen",
+              "link": "https://github.com/microsoft/autogen",
+              "description": "Multi-agent conversations",
+              "difficulty": "Beginner"
+            },
+            {
+              "name": "LiteLLM",
+              "link": "https://github.com/BerriAI/litellm",
+              "description": "Universal LLM API",
+              "difficulty": "Beginner"
+            },
+            {
+              "name": "Mem0",
+              "link": "https://github.com/mem0ai/mem0",
+              "description": "Memory layer for AI apps",
+              "difficulty": "Beginner"
+            },
+            {
+              "name": "Lamini",
+              "link": "https://lamini.ai/",
+              "description": "Enterprise LLM platform",
               "difficulty": "Beginner"
             }
           ]
