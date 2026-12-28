@@ -588,6 +588,17 @@
               "difficulty": "Intermediate"
             }
           ]
+        },
+        {
+          "name": "AI Chat & Assistants",
+          "items": [
+            {
+              "name": "Whizi",
+              "link": "https://whizi.io/",
+              "description": "GPT, Claude, Gemini, Grok and 280+ AI models in one app, with model switching mid-chat, image and video generation and chat with PDFs.",
+              "difficulty": "Beginner"
+            }
+          ]
         }
       ]
     },
