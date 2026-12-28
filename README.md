@@ -494,6 +494,7 @@ graph LR
 - **[LiteLLM](https://github.com/BerriAI/litellm)** – Universal LLM API
 - **[Mem0](https://github.com/mem0ai/mem0)** – Memory layer for AI apps
 - **[Lamini](https://lamini.ai/)** – Enterprise LLM platform
+- **[AITools (AllAITools)](https://allaitools.app/)** – Curated bilingual directory of 107+ editorially reviewed AI tools and models across 18 categories with verified pricing and comparisons
 
 ---
 
