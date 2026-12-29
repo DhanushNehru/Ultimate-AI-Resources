@@ -518,6 +518,12 @@
               "difficulty": "Beginner"
             },
             {
+              "name": "SocialScrape",
+              "link": "https://socialscrape.dev/docs",
+              "description": "Social media data for AI apps and agents: posts, comments, profiles and transcripts from 29 platforms as JSON, over REST or MCP",
+              "difficulty": "Beginner"
+            },
+            {
               "name": "Outrun AI",
               "link": "https://outrun.to",
               "description": "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription",
