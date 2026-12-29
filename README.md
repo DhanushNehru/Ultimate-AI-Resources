@@ -197,6 +197,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [Pulse](https://pulsecorp.co) – AI-moderated customer interviews for market research.
 - [MimikFlow](https://mimikflow.com/) – AI SDR that finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and books meetings.
 - [LinkedIn People Search Scraper (Apify)](https://apify.com/johnvc/linkedin-people-search-api) – Finds LinkedIn profiles by keywords, title, company or location and returns structured profile data for sales prospecting.
+- [LinkedCamp](https://www.linkedcamp.com/mcp) – Remote MCP server for running LinkedIn and email outreach campaigns, managing leads and checking reports.
 
 ### Design & Content
 - [Midjourney](https://www.midjourney.com/)
