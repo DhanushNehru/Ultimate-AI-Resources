@@ -209,6 +209,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [Beautyface](https://beautyface.app/) – AI photo editor and retouch studio: describe the change in words to retouch skin, swap outfits, relight the shot or replace the background, or start from an AI photoshoot template for headshots, portraits and dating-profile photos; free online editing.
 - [Seonix](https://seonix.ai/) – Website audit, keyword research and AI-written SEO articles published on a schedule to WordPress, Shopify, Webflow, Ghost or Wix; free plan available.
 - [LobbyClip](https://www.lobbyclip.com/) – Creates Hotel Lobby-style duo clips from two photos of friends, couples or pets; paid 1–15-second 480p/720p MP4 videos.
+- [FastFaceSwap](https://fastfaceswap.live/) – Real-time webcam face swap, anime/3D restyle and live outfit try-on rendered on cloud GPUs; works in the browser, as a Chrome extension or as a Windows virtual camera for Zoom, Discord and OBS; 60-second free trial, then paid credits.
 
 ---
 
