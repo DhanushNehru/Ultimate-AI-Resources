@@ -191,6 +191,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [Outrun AI](https://outrun.to) – Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription.
 - [MartLLM](https://martllm.com/models) – Prepaid OpenAI-compatible API and hosted MCP server for 287 image, 572 video, 44 speech and 74 music models, each call quotable ahead of time and capped at a maximum cost.
 - [Kunavo](https://kunavo.com/docs/quickstart) – Pay-as-you-go API gateway for GPT and Claude with curl, Python and Node.js examples for Chat Completions.
+- [Fruit AI Relay](https://www.cscxigua.com/) – OpenAI- and Anthropic-compatible AI API relay: a pool of free models usable at zero balance (site-wide shared daily allowance, per-model limits listed in its docs) plus paid models billed per use from a prepaid USD balance.
 
 ### Sales & Outreach
 - [ZeroGTM](https://www.gtm-zero.com/) – Open-source AI SDR agent for automated outbound sales prospecting and outreach
