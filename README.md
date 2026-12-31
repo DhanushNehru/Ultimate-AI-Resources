@@ -6,6 +6,8 @@ A curated list of Artificial Intelligence Tools, Resources, References etc. for 
 
 From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is your go-to hub for **high-quality, up-to-date AI resources**.
 
+**New to AI?** Start with the [Getting Started guide](./Getting-Started.md).
+
 ---
 
 ## Why This List?
@@ -22,6 +24,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 
 ## Contents
 
+- [Getting Started](./Getting-Started.md)
 - [Learning & Education](#learning--education)
   - [Free Courses](#free-courses)
   - [Books & Papers](#books--papers)
