@@ -32,6 +32,10 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
   - [Computer Vision](#computer-vision)
   - [Audio & Speech](#audio--speech)
   - [Reinforcement Learning](#reinforcement-learning)
+- [Prompt Engineering Resources](#prompt-engineering-resources)
+  - [Prompt Libraries & Templates](#prompt-libraries--templates)
+  - [Prompt Optimization Tools](#prompt-optimization-tools)
+  - [Best Practices Guides](#best-practices-guides)
 - [MLOps & Deployment](#mlops--deployment)
   - [Experiment Tracking](#experiment-tracking)
   - [Model Serving](#model-serving)
@@ -108,6 +112,27 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 ### Reinforcement Learning
 - [Stable Baselines3](https://github.com/DLR-RM/stable-baselines3)
 - [Ray RLlib](https://docs.ray.io/en/latest/rllib/index.html)
+
+---
+
+## Prompt Engineering Resources
+
+A curated set of resources for writing, testing, and improving prompts.
+
+### Prompt Libraries & Templates
+- [Anthropic Prompt Library](https://docs.anthropic.com/en/prompt-library/library) - Ready-to-use prompts for common tasks.
+- [OpenAI Prompt Examples](https://platform.openai.com/docs/examples) - Example prompts and patterns for the OpenAI API.
+- [Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts) - Community collection of prompt ideas and templates.
+
+### Prompt Optimization Tools
+- [Promptfoo](https://github.com/promptfoo/promptfoo) - Test and compare prompts, models, and RAG outputs.
+- [DSPy](https://github.com/stanfordnlp/dspy) - Framework for optimizing LLM pipelines with structured modules.
+- [Langfuse](https://github.com/langfuse/langfuse) - Open source tracing and prompt management for LLM apps.
+
+### Best Practices Guides
+- [OpenAI Prompt Engineering Guide](https://platform.openai.com/docs/guides/prompt-engineering) - Official guidance for better prompts and reliable results.
+- [Anthropic Prompt Engineering Guide](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) - Practical techniques for working with Claude.
+- [Google Prompt Design Strategies](https://ai.google.dev/gemini-api/docs/prompting-strategies) - Tips for structuring prompts for Gemini models.
 
 ---
 
