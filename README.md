@@ -168,6 +168,8 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [Tabnine](https://www.tabnine.com/) – AI assistant for code completion
 - [Windsurf](https://codeium.com/windsurf) – Agentic IDE by Codeium
 - [Claude Code](https://docs.claude.com/en/docs/claude-code) – Command-line AI coding agent
+- [Super Agent](https://super-agent.team/) – Always-on agent that runs Claude Code or Codex across your computers, controlled from web, phone, WeChat or Telegram
+- [Superagent](https://github.com/pungme/superagent-desktop) – Open-source desktop app that runs Claude Code, Codex and Antigravity agents in parallel git worktrees (macOS, Windows beta)
 
 ### AI Testing & QA
 - [agent-qa](https://github.com/vostride/agent-qa) – Self-improving QA agent for natural-language web and mobile tests, with CLI and MCP integration
@@ -176,21 +178,37 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [Bubble + AI](https://bubble.io/ai)
 - [Make.com AI Agents](https://www.make.com/en/ai)
 - [Dify.ai](https://dify.ai/)
+- [Seele AI](https://www.seeles.ai/) – Create a playable game from a prompt and test it in the browser.
 
 ### AI APIs
 - [OpenAI API](https://platform.openai.com/)
 - [Anthropic Claude](https://www.anthropic.com/api)
 - [Cohere](https://cohere.com/)
+- [GetYouTubeTranscript API](https://getyoutubetranscript.com/docs) – REST API that returns YouTube video transcripts as text or timestamped JSON for LLM, RAG and summarization pipelines.
+- [Free LLM API Hub](https://freellmapihub.com/) – Dated, sourced directory of free-tier and trial-credit LLM API providers, also as a no-auth JSON API and CSV.
+- [Health Vietnam](https://healthvietnam.com/en/ai-agent) – Zero-auth OpenAPI 3.1 REST API and Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`) exposing 5 read-only clinical tools, 37 stateless medical calculators, 5 SKILL.md agent skills, and a 15-language CC BY 4.0 health directory.
+- [TranscriptFetch](https://transcriptfetch.com/docs): One transcript API for YouTube, TikTok and Instagram, from one video to whole channels, with search and monitors.
+- [Outrun AI](https://outrun.to) – Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription.
+- [MartLLM](https://martllm.com/models) – Prepaid OpenAI-compatible API and hosted MCP server for 287 image, 572 video, 44 speech and 74 music models, each call quotable ahead of time and capped at a maximum cost.
+- [Kunavo](https://kunavo.com/docs/quickstart) – Pay-as-you-go API gateway for GPT and Claude with curl, Python and Node.js examples for Chat Completions.
 
 ### Sales & Outreach
 - [ZeroGTM](https://www.gtm-zero.com/) – Open-source AI SDR agent for automated outbound sales prospecting and outreach
 - [Pulse](https://pulsecorp.co) – AI-moderated customer interviews for market research.
+- [MimikFlow](https://mimikflow.com/) – AI SDR that finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and books meetings.
+- [LinkedIn People Search Scraper (Apify)](https://apify.com/johnvc/linkedin-people-search-api) – Finds LinkedIn profiles by keywords, title, company or location and returns structured profile data for sales prospecting.
 
 ### Design & Content
 - [Midjourney](https://www.midjourney.com/)
 - [Runway ML](https://runwayml.com/)
 - [ElevenLabs](https://elevenlabs.io/)
 - [Wavegrain](https://wavegrain.com/) – Makes TikTok slideshows and Instagram carousels from your brand and photos, then schedules and posts them.
+- [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) – Free native design app built in Rust that opens and saves .fig files and ships a local MCP server, so a coding agent can inspect and edit the open file; source-available (PolyForm Shield).
+- [Starpop](https://starpop.ai) – AI ad agent that researches customer language and winning ads, then generates UGC, static and video ads for e-commerce, apps and SaaS.
+- [SpokesX](https://www.spokesx.com/) – AI video creation and marketing workspace with brand workspaces, reusable AIGC spokesperson actors, upfront credit quotes, and pre-publish human review.
+- [Beautyface](https://beautyface.app/) – AI photo editor and retouch studio: describe the change in words to retouch skin, swap outfits, relight the shot or replace the background, or start from an AI photoshoot template for headshots, portraits and dating-profile photos; free online editing.
+- [Seonix](https://seonix.ai/) – Website audit, keyword research and AI-written SEO articles published on a schedule to WordPress, Shopify, Webflow, Ghost or Wix; free plan available.
+- [LobbyClip](https://www.lobbyclip.com/) – Creates Hotel Lobby-style duo clips from two photos of friends, couples or pets; paid 1–15-second 480p/720p MP4 videos.
 
 ---
 
@@ -237,7 +255,8 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - **[Leonardo.AI](https://leonardo.ai/)** – Game asset generation
 - **[Ideogram](https://ideogram.ai/)** – Text rendering in images (finally!)
 - **[CapCut AI](https://www.capcut.com/)** – AI video editing for creators
-- **[Twistavo](https://twistavo.com/)** – AI video studio for character swap and AI influencer videos, with several image and video models on one credit balance
+- **[APPLORE](https://applore.app/ai-app-icon-generator)** – AI app icon generator backed by a library of 18,000+ real app icons
+- **[Twistavo](https://twistavo.com/)** – AI video studio that replaces 1 to 4 people in a filmed clip and keeps the original sound; paid, one free image
 
 ---
 
