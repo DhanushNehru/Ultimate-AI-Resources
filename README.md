@@ -256,6 +256,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - **[Ideogram](https://ideogram.ai/)** – Text rendering in images (finally!)
 - **[CapCut AI](https://www.capcut.com/)** – AI video editing for creators
 - **[APPLORE](https://applore.app/ai-app-icon-generator)** – AI app icon generator backed by a library of 18,000+ real app icons
+- **[Twistavo](https://twistavo.com/)** – AI video studio that replaces 1 to 4 people in a filmed clip and keeps the original sound; paid, one free image
 
 ---
 
