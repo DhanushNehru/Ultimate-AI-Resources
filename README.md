@@ -32,6 +32,10 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
   - [Computer Vision](#computer-vision)
   - [Audio & Speech](#audio--speech)
   - [Reinforcement Learning](#reinforcement-learning)
+- [Open Source Models](#open-source-models)
+  - [LLMs](#llms)
+  - [Vision Models](#vision-models)
+  - [Audio Models](#audio-models)
 - [MLOps & Deployment](#mlops--deployment)
   - [Experiment Tracking](#experiment-tracking)
   - [Model Serving](#model-serving)
@@ -108,6 +112,25 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 ### Reinforcement Learning
 - [Stable Baselines3](https://github.com/DLR-RM/stable-baselines3)
 - [Ray RLlib](https://docs.ray.io/en/latest/rllib/index.html)
+
+---
+
+## Open Source Models
+
+A quick catalog of notable open models you can explore, run, or fine-tune.
+
+### LLMs
+- [Llama](https://github.com/meta-llama/llama) - Meta's open model family for chat, coding, and general text tasks.
+- [Mistral](https://github.com/mistralai/mistral-inference) - Lightweight, strong open models from Mistral AI for fast inference.
+- [Gemma](https://github.com/google-deepmind/gemma) - Google's open models built for responsible research and developer use.
+
+### Vision Models
+- [Segment Anything (SAM)](https://github.com/facebookresearch/segment-anything) - Meta's model for promptable image segmentation across many image types.
+- [DINO](https://github.com/facebookresearch/dino) - Self-supervised vision model from Meta AI useful for image features and research.
+
+### Audio Models
+- [VALL-E](https://github.com/microsoft/unilm/tree/master/valle) - Microsoft's neural codec language model for text-to-speech research.
+- [MusicGen](https://github.com/facebookresearch/audiocraft) - Meta's model for generating music from text prompts and melodies.
 
 ---
 
