@@ -300,7 +300,7 @@ export default function App() {
           <span className="font-bold">Ultimate AI Resources</span>
         </div>
         <p className="text-muted text-sm">
-          © 2026 Developed by Dhanush Nehru.
+          © 2027 Developed by Dhanush Nehru.
         </p>
         <div className="flex items-center gap-6">
           <a href="#" className="text-muted hover:text-white transition-colors text-sm">Contribute</a>
