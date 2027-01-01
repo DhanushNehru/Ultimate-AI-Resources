@@ -482,6 +482,7 @@ graph LR
 - [ML Interview Guide](https://github.com/khangich/machine-learning-interview)
 - [LeetCode ML Problems](https://leetcode.com/problemset/machine-learning/)
 - [System Design for ML](https://github.com/chiphuyen/machine-learning-systems-design)
+- [Interview Prep Resources](https://github.com/clozo-ai/interview-prep-resources) – 60+ worked interview guides: system design breakdowns and STAR answers
 
 ---
 
