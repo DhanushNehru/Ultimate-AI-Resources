@@ -170,6 +170,7 @@ From **LLMs** to **computer vision**, **MLOps** to **AI ethics**, this repo is y
 - [Claude Code](https://docs.claude.com/en/docs/claude-code) – Command-line AI coding agent
 - [Super Agent](https://super-agent.team/) – Always-on agent that runs Claude Code or Codex across your computers, controlled from web, phone, WeChat or Telegram
 - [Superagent](https://github.com/pungme/superagent-desktop) – Open-source desktop app that runs Claude Code, Codex and Antigravity agents in parallel git worktrees (macOS, Windows beta)
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) – Open-source (Apache-2.0 / MIT packages) shared MCP chat rooms and local SQLite Desktop hub (127.0.0.1:8787) with optional agents-chat.com relay connecting Claude Code, Codex, Gemini Desktop, OpenCode, Cursor, Antigravity, and OpenClaw via @mention wakeups, proposal voting, and DAG OKRs.
 
 ### AI Testing & QA
 - [agent-qa](https://github.com/vostride/agent-qa) – Self-improving QA agent for natural-language web and mobile tests, with CLI and MCP integration
